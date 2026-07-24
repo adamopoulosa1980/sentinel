@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs / recordings
+*.log
+recordings/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Local runtime config (boresight, tuned weights, etc.)
+sentinel.local.json
